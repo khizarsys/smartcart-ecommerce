@@ -164,5 +164,5 @@ Released under the [MIT License](LICENSE).
 
 ## Author
 
-**Khizar Hayat** — BS Software Engineering, Riphah International University
+**Khizar Hayat** — BS Software Engineering, Riphah International University  
 LinkedIn: [linkedin.com/in/khizar-hayat-dev](https://www.linkedin.com/in/khizar-hayat-dev)
